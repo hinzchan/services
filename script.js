@@ -25,16 +25,6 @@ const apps = [
     description: "Scan and read QR codes with a focused, easy-to-use tool."
   },
   {
-    name: "相機册",
-    subtitle: "Camera Album",
-    category: "Photo · Mobile",
-    packageName: "com.hinzappz.my_album",
-    image: "https://play-lh.googleusercontent.com/E7Ib8jmsxfp0WMQwXD2NOi9GHCIa26xIXAiy1747RbdNXQtwe065ZytOfmtFP3qOMWYNnPgkLprl0AJq695o=w416-h235-rw",
-    accent: "#eee0fa",
-    mark: "相",
-    description: "A simple home for capturing and revisiting the moments that matter."
-  },
-  {
     name: "原始點介紹2",
     subtitle: "A practical reference app",
     category: "Reference · Mobile",
@@ -62,7 +52,7 @@ const games = [
     subtitle: "Banana · Creative play",
     category: "Creative · Game",
     packageName: "com.hinzappz.nbanana",
-    image: "https://play-lh.googleusercontent.com/uoDGmQV7CCJL45ndbkJL7ZfcxJR_EtDhRlhRNPZi-3TwWKG-VAcF1E4YzchDMtTGHmZZyR6TewCopY6PyT=w416-h235-rw",
+    image: "https://play-lh.googleusercontent.com/wneefZqmXQKaP7Fbyjj-6DnaYACNpq8Y8OXGJaOnkatXpe9dlTGYs2wY14Sw3M9irtCVo2yPh-a_4Xx-uJRanQ=s512",
     accent: "#f0e5f7",
     mark: "蕉",
     description: "A playful creative world where a curious banana gets the spotlight."
