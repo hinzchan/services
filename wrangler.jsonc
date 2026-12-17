@@ -1,8 +1,0 @@
-{
-  "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "hinzappz",
-  "compatibility_date": "2026-12-18",
-  "assets": {
-    "directory": "./public"
-  }
-}
